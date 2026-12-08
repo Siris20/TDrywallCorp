@@ -287,7 +287,7 @@ export default function Cotizacion() {
               <div className="p-4 border-b border-slate-100 dark:border-slate-800"><h4 className="font-bold flex items-center gap-2"><span className="material-symbols-outlined text-td-green">location_on</span> {t('cotizacion.sidebar.jobLoc')}</h4></div>
               <div className="relative z-0" style={{ height: "280px" }}>
                 <MapContainer center={DEFAULT_CENTER} zoom={DEFAULT_ZOOM} style={{ height: "100%", width: "100%" }} scrollWheelZoom={true}>
-                  <TileLayer attribution='&copy; <a href="https://carto.com/">CARTO</a>' url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png" />
+                  <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
                   <LocationMarker position={location} setPosition={setLocation} />
                 </MapContainer>
               </div>

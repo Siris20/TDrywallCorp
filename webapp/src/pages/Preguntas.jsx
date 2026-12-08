@@ -6,7 +6,7 @@ export default function Preguntas() {
 
   return (
     <div className="bg-td-white dark:bg-td-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
-      <main className="flex flex-1 justify-center py-12 px-6">
+      <main className="flex flex-1 justify-center pt-32 pb-12 px-6">
         <div className="layout-content-container flex flex-col max-w-[800px] flex-1">
           <div className="flex flex-col gap-4 mb-10 text-center md:text-left">
             <h1 className="text-slate-900 dark:text-slate-100 text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">

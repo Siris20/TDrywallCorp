@@ -40,12 +40,13 @@ export default function Navbar() {
         </Link>
 
         {/* Links - Escritorio (hidden en móviles, flex en md) */}
-        <nav className={`hidden md:flex items-center gap-8 font-display transition-colors duration-500 ${scrolled ? "text-td-dark" : "text-white"
+        <nav         className={`hidden md:flex items-center gap-4 lg:gap-8 font-display transition-colors duration-500 ${scrolled ? "text-td-dark" : "text-white"
           }`}>
           <Link to="/" className="hover:text-td-green transition-colors">{t('navbar.inicio')}</Link>
           <Link to="/servicios" className="hover:text-td-green transition-colors">{t('navbar.servicios')}</Link>
           <Link to="/proyectos" className="hover:text-td-green transition-colors">{t('navbar.proyectos')}</Link>
           <Link to="/nosotros" className="hover:text-td-green transition-colors">{t('navbar.nosotros')}</Link>
+          <Link to="/preguntas" className="hover:text-td-green transition-colors">{t('navbar.faq')}</Link>
         </nav>
 
         {/* Acciones */}
@@ -94,6 +95,7 @@ export default function Navbar() {
           <Link to="/servicios" onClick={() => setIsOpen(false)} className="hover:text-td-green transition-colors py-2 border-b border-gray-100/10">{t('navbar.servicios')}</Link>
           <Link to="/proyectos" onClick={() => setIsOpen(false)} className="hover:text-td-green transition-colors py-2 border-b border-gray-100/10">{t('navbar.proyectos')}</Link>
           <Link to="/nosotros" onClick={() => setIsOpen(false)} className="hover:text-td-green transition-colors py-2 border-b border-gray-100/10">{t('navbar.nosotros')}</Link>
+          <Link to="/preguntas" onClick={() => setIsOpen(false)} className="hover:text-td-green transition-colors py-2 border-b border-gray-100/10">{t('navbar.faq')}</Link>
 
           {/* Botón de cotizar repetido dentro del menú móvil solo para pantallas muy pequeñas */}
           <Link
