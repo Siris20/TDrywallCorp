@@ -138,6 +138,45 @@
       "other": "Otros"
     }
   },
+  "preguntas": {
+    "title": "Preguntas frecuentes",
+    "description": "Resolvemos tus dudas sobre nuestros servicios de instalación de drywall en San Francisco y sus alrededores.",
+    "questions": [
+      {
+        "question": "¿Cuánto cuesta la instalación de drywall?",
+        "answer": "El costo depende del tipo de trabajo, los materiales y el acabado que necesites. Contáctanos para recibir un presupuesto detallado y sin compromiso para tu proyecto."
+      },
+      {
+        "question": "¿Hacen trabajos en departamentos habitados?",
+        "answer": "Sí, nos especializamos en trabajar de forma ordenada. Protegemos tus muebles y pisos, y procuramos reducir el polvo y el ruido para minimizar las molestias durante la remodelación."
+      },
+      {
+        "question": "¿Cuánto tiempo tardan?",
+        "answer": "El tiempo depende del tamaño y la complejidad del proyecto. Revisaremos tus necesidades y el alcance del trabajo para darte un plazo estimado."
+      },
+      {
+        "question": "¿Cobran por mano de obra o por pie cuadrado?",
+        "answer": "Podemos cotizar el proyecto según el alcance del trabajo. Si ya cuentas con los materiales, también podemos preparar una cotización para la instalación."
+      },
+      {
+        "question": "¿Dan garantía por escrito?",
+        "answer": "Los términos de garantía dependen del proyecto y se especifican en la cotización o el acuerdo de servicio."
+      },
+      {
+        "question": "¿Trabajan fines de semana?",
+        "answer": "La disponibilidad depende del proyecto y de la agenda. Contáctanos para consultar opciones de horario."
+      }
+    ],
+    "cta": {
+      "title": "¿Aún tienes dudas?",
+      "description": "Si no encontraste la respuesta que buscabas, contáctanos y con gusto te ayudaremos.",
+      "button": "Enviar WhatsApp"
+    },
+    "coverage": {
+      "mapTitle": "Mapa del área de servicio en San Francisco y Manteca, California",
+      "label": "Servicio en San Francisco y alrededores, incluyendo Manteca"
+    }
+  },
   "nosotros": {
     "hero": {
       "title": "El equipo que deja todo perfecto",

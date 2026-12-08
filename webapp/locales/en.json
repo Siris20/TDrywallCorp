@@ -138,6 +138,45 @@
       "other": "Other"
     }
   },
+  "preguntas": {
+    "title": "Frequently Asked Questions",
+    "description": "Answers to common questions about our drywall installation services in San Francisco and surrounding areas.",
+    "questions": [
+      {
+        "question": "How much does drywall installation cost?",
+        "answer": "The cost depends on the type of work, materials, and finish you need. Contact us for a detailed, no-obligation estimate for your project."
+      },
+      {
+        "question": "Do you work in occupied apartments?",
+        "answer": "Yes, we take care to keep our work organized. We protect your furniture and floors and work to minimize dust and noise during the remodel."
+      },
+      {
+        "question": "How long does a project take?",
+        "answer": "Timing depends on the project's size and complexity. We will review your needs and project scope to provide an estimated timeline."
+      },
+      {
+        "question": "Do you charge for labor or by the square foot?",
+        "answer": "We can prepare an estimate based on the scope of work. If you already have the materials, we can also quote the installation labor."
+      },
+      {
+        "question": "Do you provide a written warranty?",
+        "answer": "Warranty terms depend on the project and are specified in the estimate or service agreement."
+      },
+      {
+        "question": "Do you work on weekends?",
+        "answer": "Availability depends on the project and our schedule. Contact us to ask about scheduling options."
+      }
+    ],
+    "cta": {
+      "title": "Still have questions?",
+      "description": "If you couldn't find the answer you were looking for, contact us and we'll be happy to help.",
+      "button": "Message us on WhatsApp"
+    },
+    "coverage": {
+      "mapTitle": "Service area map for San Francisco and Manteca, California",
+      "label": "Serving San Francisco and surrounding areas, including Manteca"
+    }
+  },
   "nosotros": {
     "hero": {
       "title": "The team that leaves everything perfect",
