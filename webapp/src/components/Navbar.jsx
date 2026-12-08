@@ -32,7 +32,7 @@ export default function Navbar() {
 
         {/* Logo Section */}
         <Link to="/" className="flex items-center gap-3" onClick={() => setIsOpen(false)}>
-          <img src="./logo.webp" alt="Logo" className="h-10 w-auto" />
+          <img src="/logo.webp" alt="TDrywallCorp" className="h-10 w-auto" />
           <h1 className={`text-xl font-display font-bold transition-colors duration-500 ${scrolled ? "text-td-dark" : "text-white"
             }`}>
             Drywall <span className="text-td-green">Corp</span>
